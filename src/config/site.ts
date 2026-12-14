@@ -50,6 +50,7 @@ export const site = {
 
   support: {
     email: 'support@chatgptopenplus.com',
+    qq: '1406213199',
     hours: '工作日与周末均受理 · 通常 24 小时内回复',
   },
 

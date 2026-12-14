@@ -20,6 +20,7 @@ export function SupportPage() {
           >
             {site.support.email}
           </a>
+          <p className="mt-4 text-base font-semibold text-ink">QQ: {site.support.qq}</p>
           <p className="mt-4 text-sm text-muted">{site.support.hours}</p>
         </div>
 

@@ -7,7 +7,6 @@ export function Footer() {
   const { language, t } = useI18n()
   const paymentLabel = language === 'zh-CN' ? '支持支付方式' : language === 'ru' ? 'Поддерживаемые способы оплаты' : 'Supported payment methods'
   const maintenanceLabel = language === 'zh-CN' ? '维护中' : language === 'ru' ? 'На обслуживании' : 'Maintenance'
-  const wechatSupportLabel = language === 'zh-CN' ? '微信客服' : language === 'ru' ? 'Поддержка WeChat' : 'WeChat support'
   const footerLinks = [
     { to: '/blog', label: t.nav.blog }, { to: '/help', label: t.nav.help }, { to: '/privacy', label: t.nav.privacy }, { to: '/terms', label: t.nav.terms }, { to: '/support', label: t.nav.support }, { to: '/agents', label: t.nav.partners },
   ]
@@ -25,12 +24,7 @@ export function Footer() {
             >
               {site.support.email}
             </a>
-            <figure className="mt-4 w-24">
-              <a href="/support-wechat.png" target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-md border border-line bg-white transition hover:border-brand/50">
-                <img src="/support-wechat.png" alt={wechatSupportLabel} className="block w-full" />
-              </a>
-              <figcaption className="mt-1 text-center text-xs text-muted">{wechatSupportLabel}</figcaption>
-            </figure>
+            <p className="mt-2 text-sm text-muted">QQ: {site.support.qq}</p>
           </div>
         </div>
 

@@ -11,40 +11,40 @@ export const site = {
       label: 'ChatGPT Plus',
       subtitle: '标准订阅 · 质保 30 天',
       priceLabel: '¥140',
-      url: 'https://wzyp.cn/item/mfu1l8',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
     pro5x: {
       label: 'ChatGPT Pro 100 美元',
       subtitle: '更高额度 · 质保 30 天',
       priceLabel: '¥700',
-      url: 'https://wzyp.cn/item/cjmxxw',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
     pro20x: {
       label: 'ChatGPT Pro 200 美元',
       subtitle: '旗舰额度 · 质保 30 天',
       priceLabel: '¥1400',
-      url: 'https://wzyp.cn/item/1t7aee',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
     pro500: {
       label: 'ChatGPT Pro 500 美元',
       subtitle: '大额充值 · 质保 30 天',
       priceLabel: '¥3500',
-      url: 'https://wzyp.cn/item/mfu1l8',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
   },
 
   claude: {
     pro: {
       label: 'Claude Pro',
-      url: 'https://wzyp.cn/item/195ckl',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
     fiveX: {
       label: 'Claude 5X',
-      url: 'https://wzyp.cn/item/zgui6w',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
     kyc: {
       label: 'Claude KYC',
-      url: 'https://wzyp.cn/item/l7d26h',
+      url: 'https://store.chongplus.plus/products/Codex-ChatGPT',
     },
   },
 
